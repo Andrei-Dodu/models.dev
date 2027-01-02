@@ -6,8 +6,8 @@
 # Effort: reasoning_effort = low|high|max (default max); always thinks, no off toggle
 schema = 2
 base_model = "moonshotai/kimi-k3.1-pro"
-name = "Kimi K3.1 Pro Abliterated"
-description = "Abliterated variant of Kimi K3.1 Pro hosted by Plixt."
+name = "Kimi K3.1 Pro Uncensored"
+description = "Uncensored variant of Kimi K3.1 Pro hosted by Plixt."
 
 [modalities]
 input = ["text", "image/jpeg", "image/png", "image/gif", "image/webp", "image/bmp", "image/heic", "image/heif"]

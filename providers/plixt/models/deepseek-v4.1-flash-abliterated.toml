@@ -9,8 +9,8 @@
 # Effort: reasoning_effort = low|high|max (default high; medium maps to high)
 schema = 2
 base_model = "deepseek/deepseek-v4.1-flash"
-name = "DeepSeek V4.1 Flash Abliterated"
-description = "Abliterated variant of DeepSeek V4.1 Flash hosted by Plixt."
+name = "DeepSeek V4.1 Flash Uncensored"
+description = "Uncensored variant of DeepSeek V4.1 Flash hosted by Plixt."
 
 [capabilities]
 reasoning = { supported = true, toggle = true, effort = ["low", "high", "max"], default = { type = "effort", value = "high" } }

@@ -6,8 +6,8 @@
 # Effort: reasoning_effort = none|low|high|xhigh (default high); none turns thinking off, so no separate toggle
 schema = 2
 base_model = "alibaba/qwen4-35b-a3b"
-name = "Qwen4 35B Abliterated"
-description = "Abliterated variant of Qwen4 35B-A3B hosted by Plixt."
+name = "Qwen4 35B Uncensored"
+description = "Uncensored variant of Qwen4 35B-A3B hosted by Plixt."
 
 [modalities]
 input = ["text", "image/bmp", "image/jpeg", "image/png", "image/tiff", "image/webp", "image/heic"]

@@ -6,8 +6,8 @@
 # Effort: reasoning_effort = low|high|max (default max); no toggle (thinking.type only accepts enabled)
 schema = 2
 base_model = "zhipuai/glm-5.3"
-name = "GLM 5.3 Abliterated"
-description = "Abliterated variant of GLM 5.3 hosted by Plixt."
+name = "GLM 5.3 Uncensored"
+description = "Uncensored variant of GLM 5.3 hosted by Plixt."
 
 [capabilities]
 reasoning = { supported = true, effort = ["low", "high", "max"], default = { type = "effort", value = "max" } }

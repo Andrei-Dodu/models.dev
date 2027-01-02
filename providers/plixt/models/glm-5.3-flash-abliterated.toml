@@ -7,8 +7,8 @@
 # Effort: reasoning_effort = low|high|max (default max); no toggle (thinking.type only accepts enabled)
 schema = 2
 base_model = "zhipuai/glm-5.3-flash"
-name = "GLM 5.3 Flash Abliterated"
-description = "Abliterated variant of GLM 5.3 Flash hosted by Plixt."
+name = "GLM 5.3 Flash Uncensored"
+description = "Uncensored variant of GLM 5.3 Flash hosted by Plixt."
 
 [modalities]
 input = ["text", "image/jpeg", "image/png"]
